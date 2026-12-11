@@ -54,20 +54,26 @@
     </nav>
 
     <section class="hero" id="home">
-        <div class="hero-media" aria-hidden="true">
-            <img
-                src="images/hero-intro.jpg"
-                alt=""
-                width="1024"
-                height="768"
-                loading="eager"
-                decoding="async"
-            >
-        </div>
-        <div class="hero-content">
-            <h1>Artist & Digital Designer</h1>
-            <p class="subtitle">I also coded and created this web portfolio!</p>
-            <a href="#projects" class="cta-button">View My Work</a>
+        <div class="hero-media">
+            <div class="hero-video-window">
+                <video
+                    width="720"
+                    height="720"
+                    autoplay
+                    muted
+                    loop
+                    playsinline
+                    preload="auto"
+                    poster="images/hero-intro-poster.jpg"
+                    aria-hidden="true"
+                >
+                    <source src="images/hero-intro.mp4" type="video/mp4">
+                </video>
+                <div class="hero-content">
+                    <h1>Artist & Digital Designer</h1>
+                    <p class="subtitle">I also coded and created this web portfolio!</p>
+                </div>
+            </div>
         </div>
     </section>
 
